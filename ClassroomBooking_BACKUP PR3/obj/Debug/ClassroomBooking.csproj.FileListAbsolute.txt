@@ -1,0 +1,73 @@
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\ClassroomBooking.csproj.AssemblyReference.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\MainWindow.baml
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\MainWindow.g.cs
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\App.g.cs
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\ClassrooBooking_MarkupCompile.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\ClassrooBooking.g.resources
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\ClassrooBooking.Properties.Resources.resources
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\ClassroomBooking.csproj.GenerateResource.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\ClassroomBooking.csproj.CoreCompileInputs.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\ClassrooBooking.exe
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassrooBooking\obj\Debug\ClassrooBooking.pdb
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassroomBooking\obj\Debug\ClassroomBooking.csproj.AssemblyReference.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassroomBooking\obj\Debug\MainWindow.baml
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassroomBooking\obj\Debug\MainWindow.g.cs
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassroomBooking\obj\Debug\App.g.cs
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassroomBooking\obj\Debug\ClassrooBooking_MarkupCompile.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassroomBooking\obj\Debug\ClassrooBooking.g.resources
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassroomBooking\obj\Debug\ClassrooBooking.Properties.Resources.resources
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassroomBooking\obj\Debug\ClassroomBooking.csproj.GenerateResource.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassrooBooking\ClassroomBooking\obj\Debug\ClassroomBooking.csproj.CoreCompileInputs.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\ClassroomBooking.csproj.AssemblyReference.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\MainWindow.baml
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\MainWindow.g.cs
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\App.g.cs
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\ClassrooBooking_MarkupCompile.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\ClassrooBooking.g.resources
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\ClassrooBooking.Properties.Resources.resources
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\ClassroomBooking.csproj.GenerateResource.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\ClassroomBooking.csproj.CoreCompileInputs.cache
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\bin\Debug\ClassrooBooking.exe.config
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\bin\Debug\ClassrooBooking.exe
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\bin\Debug\ClassrooBooking.pdb
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\ClassrooBooking.exe
+S:\2 курс ИСП2311\Ястребов Роман\ClassroomBooking\obj\Debug\ClassrooBooking.pdb
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\ClassroomBooking.csproj.AssemblyReference.cache
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\MainWindow.baml
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\MainWindow.g.cs
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\App.g.cs
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\ClassrooBooking_MarkupCompile.cache
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\ClassrooBooking.g.resources
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\ClassrooBooking.Properties.Resources.resources
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\ClassroomBooking.csproj.GenerateResource.cache
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\ClassroomBooking.csproj.CoreCompileInputs.cache
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\ClassrooBooking.exe
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР2\ClassroomBooking\obj\Debug\ClassrooBooking.pdb
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\ClassroomBooking.csproj.AssemblyReference.cache
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\MainWindow.baml
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\MainWindow.g.cs
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\App.g.cs
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\ClassrooBooking_MarkupCompile.cache
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\ClassrooBooking.g.resources
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\ClassrooBooking.Properties.Resources.resources
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\ClassroomBooking.csproj.GenerateResource.cache
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\ClassroomBooking.csproj.CoreCompileInputs.cache
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\ClassrooBooking.exe
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\obj\Debug\ClassrooBooking.pdb
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\bin\Debug\ClassrooBooking.exe.config
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\bin\Debug\ClassrooBooking.exe
+S:\2 курс ИСП2311\Доброрадных Дмитрий\Внедрение, поддержка компьютерных систем\ПР3\ClassroomBooking_BACKUP\bin\Debug\ClassrooBooking.pdb
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\bin\Debug\ClassrooBooking.exe.config
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\bin\Debug\ClassrooBooking.exe
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\bin\Debug\ClassrooBooking.pdb
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\ClassroomBooking.csproj.AssemblyReference.cache
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\MainWindow.baml
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\MainWindow.g.cs
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\App.g.cs
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\ClassrooBooking_MarkupCompile.cache
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\ClassrooBooking.g.resources
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\ClassrooBooking.Properties.Resources.resources
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\ClassroomBooking.csproj.GenerateResource.cache
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\ClassroomBooking.csproj.CoreCompileInputs.cache
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\ClassrooBooking.exe
+S:\ИСП 2191\Подобин\ClassroomBooking_BACKUP PR3\obj\Debug\ClassrooBooking.pdb
